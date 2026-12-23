@@ -86,6 +86,42 @@ performance.
 [Source Code](programming-assignments/assignment-2/assignment2.cpp)
 · [Report](theoretical-assignments/Assignment-2.pdf)
 
+### [Assignment 3 — Polytope Volume Computation](programming-assignments/assignment-3/)
+
+Implementation and experimental evaluation of deterministic and
+randomized algorithms for computing the volume of convex polytopes
+in higher dimensions.
+
+#### Volume Computation Methods
+
+- Volume computation via d-dimensional triangulation using CGAL
+- Deterministic approximation using coordinate extrema
+- Randomized volume approximation using volesti's Cooling Balls algorithm
+- Simplex volume computation using matrix determinants
+
+#### Experimental Evaluation
+
+The algorithms are evaluated on three families of convex polytopes:
+
+- Hypercubes
+- Cross-polytopes
+- Convex hulls of random points sampled from the unit ball
+
+Experiments are conducted in dimensions 3, 5, 10, and 20,
+investigating the impact of dimensionality and polytope geometry
+on computational performance and approximation accuracy.
+
+#### Performance Metrics
+
+- Running time
+- Relative approximation error
+- Scalability with respect to dimension
+- Trade-offs between accuracy and computational cost
+
+[Source Code](programming-assignments/assignment-3/)
+· [Datasets](programming-assignments/assignment-3/data/)
+· [Report](theoretical-assignments/Assignment-3.pdf)
+
 ## Tools and Technologies
 
 - C++
