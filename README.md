@@ -122,6 +122,55 @@ on computational performance and approximation accuracy.
 · [Datasets](programming-assignments/assignment-3/data/)
 · [Report](theoretical-assignments/Assignment-3.pdf)
 
+## Research Paper Presentation
+
+### [Randomized Geometric Tools for Anomaly Detection in Stock Markets](presentations/Randomized-Geometric-Tools-for-Anomaly-Detection-in-Stock-Markets.pdf)
+
+A presentation of the research paper by Cyril Bachelard,
+Apostolos Chalkis, Vissarion Fisikopoulos, and Elias Tsigaridas,
+published at the 26th International Conference on Artificial
+Intelligence and Statistics (AISTATS 2023).
+
+The paper introduces a geometric framework for detecting
+low-volatility anomalies in stock markets through randomized
+algorithms, high-dimensional geometry, and Markov Chain
+Monte Carlo (MCMC) methods.
+
+It explores the intersection of computational geometry,
+probability theory, randomized algorithms, and quantitative finance.
+
+#### Topics Covered
+
+- Portfolio Geometry and the Low-Volatility Anomaly
+- High-Dimensional Convex Geometry
+- Intersections of Simplices and Ellipsoids
+- Spherical Geometry and Geodesics
+- Connected Components and Membership Oracles
+- Uniform Sampling on Spherical Patches
+- Markov Chain Monte Carlo (MCMC)
+- Randomized Volume Approximation
+- Experimental Analysis of Financial Portfolios
+
+#### Algorithmic Techniques
+
+- Great Cycle Walk (GCW)
+- Reflective Great Cycle Walk (ReGCW)
+- von Mises–Fisher Distribution
+- Multiphase Monte Carlo (MMC)
+- Simulated Annealing
+- Chebyshev's Inequality
+- Convergence Analysis
+
+#### Reference
+
+Bachelard, C., Chalkis, A., Fisikopoulos, V., & Tsigaridas, E. (2023).
+*Randomized Geometric Tools for Anomaly Detection in Stock Markets.*
+Proceedings of the 26th International Conference on Artificial
+Intelligence and Statistics (AISTATS), PMLR 206, 9400–9416.
+
+[Original Research Paper](https://proceedings.mlr.press/v206/bachelard23a.html)
+· [Paper PDF](https://proceedings.mlr.press/v206/bachelard23a/bachelard23a.pdf)
+
 ## Tools and Technologies
 
 - C++
